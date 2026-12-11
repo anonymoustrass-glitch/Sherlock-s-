@@ -1,0 +1,6 @@
+{
+  "appId": "com.fardexs.sherlock",
+  "appName": "Sherlock",
+  "webDir": "www",
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}

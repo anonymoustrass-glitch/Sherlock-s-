@@ -1,0 +1,8 @@
+CARA BUAT APK (gratis, tanpa kuota AI):
+1. Buka github.com, login, buat repository baru (Private juga boleh).
+2. Upload SEMUA isi folder ini (termasuk folder .github, www, dll).
+   Tips: di HP, pakai "Add file > Upload files". Kalau folder .github tidak ikut,
+   buat manual file .github/workflows/build.yml lalu salin isinya.
+3. Buka tab "Actions" -> tunggu "Build APK" selesai (sekitar 5-8 menit).
+4. Klik run yang berhasil -> bagian Artifacts -> download "Sherlock-APK".
+5. Ekstrak zip, install app-debug.apk di HP (izinkan "install dari sumber tidak dikenal").
